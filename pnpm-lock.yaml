@@ -11,9 +11,6 @@ importers:
       '@astrojs/check':
         specifier: ^0.9.4
         version: 0.9.4(prettier-plugin-astro@0.14.1)(prettier@3.6.2)(typescript@5.9.2)
-      '@effective/css-reset':
-        specifier: ^3.2.0
-        version: 3.2.0
       astro:
         specifier: ^5.13.3
         version: 5.13.4(@types/node@24.3.0)(@vercel/functions@2.2.13)(rollup@4.49.0)(typescript@5.9.2)(yaml@2.8.1)
@@ -167,9 +164,6 @@ packages:
 
   '@capsizecss/unpack@2.4.0':
     resolution: {integrity: sha512-GrSU71meACqcmIUxPYOJvGKF0yryjN/L1aCuE9DViCTJI7bfkjgYDPD1zbNDcINJwSSP6UaBZY9GAbYDO7re0Q==}
-
-  '@effective/css-reset@3.2.0':
-    resolution: {integrity: sha512-Pa+bAIID40L5UUuxS+h1m96byDaj+GTlUDiljKGAVjaIY4b1bUEeYOQkAQokmAorI1gfLOJlAGiOmFVV+EFhAQ==}
 
   '@emmetio/abbreviation@2.3.3':
     resolution: {integrity: sha512-mgv58UrU3rh4YgbE/TzgLQwJ3pFsHHhCLqY20aJq+9comytTXUDNGG/SMtSeMJdkpxgXSXunBGLD8Boka3JyVA==}
@@ -2387,8 +2381,6 @@ snapshots:
       fontkit: 2.0.4
     transitivePeerDependencies:
       - encoding
-
-  '@effective/css-reset@3.2.0': {}
 
   '@emmetio/abbreviation@2.3.3':
     dependencies:
